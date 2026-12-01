@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:17:18.255Z",
+ "updated": "2026-12-01T01:06:11.698Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,14 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "I8Audq9xgC4",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#りんごカップ】VALORANT大会顔合わせ🍎w/綱倉景十郎、蛙声けろまる、天羽みあ、baruboy【#華咲みもざ / VALORANT】",
-   "start": "2026-11-23T11:59:37Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=I8Audq9xgC4"
-  },
   {
    "id": "OwJCleIkgXc",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -91,17 +83,17 @@
    "id": "IHq9x8UM5Xs",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【参加型】47都道府県リスナー集めチャレンジ！💐🎀【 #華咲みもざ / #雑談 】",
-   "start": "2026-11-30T12:00:00Z",
-   "status": "upcoming",
+   "start": "2026-11-30T12:00:11Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=IHq9x8UM5Xs"
   },
   {
-   "id": "wCbzN0w0tvw",
-   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "【 歌枠/睡眠導入】優しいお姉さんの雑談と癒しの静かなお歌枠🌙【 花咲すみれ】#すみらいぶ",
-   "start": "2026-11-30T14:00:00Z",
+   "id": "MDz_Ks9YYu0",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#学園アイドルマスター】花海咲季 STEP1親愛度コミュ鑑賞会♡＃１７【 #華咲みもざ / ネタバレ注意 】",
+   "start": "2026-12-01T12:00:00Z",
    "status": "upcoming",
-   "url": "https://www.youtube.com/watch?v=wCbzN0w0tvw"
+   "url": "https://www.youtube.com/watch?v=MDz_Ks9YYu0"
   },
   {
    "id": "_l3DD22yBto",
@@ -112,6 +104,14 @@
    "url": "https://www.youtube.com/watch?v=_l3DD22yBto"
   },
   {
+   "id": "M0Iij0R6muo",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#りんごカップ】本番まであと2日!!VALO大会スクリム🍎#まだ決まっていませんWIN【#華咲みもざ / VALORANT】",
+   "start": "2026-12-02T12:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=M0Iij0R6muo"
+  },
+  {
    "id": "qS0CpmOxZPs",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
    "title": "【R.E.P.O.】すみれ視点💜歌枠リレーで仲良くなったお友達と宝探し💰【#花咲すみれ 】#玉町ぷえ #ノアポラリス　#白鳥怜奈",
@@ -120,12 +120,36 @@
    "url": "https://www.youtube.com/watch?v=qS0CpmOxZPs"
   },
   {
+   "id": "RYSsw4WqRJE",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#学園アイドルマスター】花海佑芽 STEP1親愛度コミュ鑑賞会♡＃１８【 #華咲みもざ / ネタバレ注意 】",
+   "start": "2026-12-03T12:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=RYSsw4WqRJE"
+  },
+  {
    "id": "bo7Mg77mXAc",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【#りんごカップ】はじめての大会出場！🍎#まだ決まっていませんWIN【#華咲みもざ / VALORANT】",
    "start": "2026-12-04T12:00:00Z",
    "status": "upcoming",
    "url": "https://www.youtube.com/watch?v=bo7Mg77mXAc"
+  },
+  {
+   "id": "f8CKCa5peK0",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#バンドで恋する歌枠リレー】開会式🎸出演者さまの意気込みをご紹介✨【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-05T07:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=f8CKCa5peK0"
+  },
+  {
+   "id": "-UzCLrBPUuE",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【雑談】初のFPS大会＆主催歌枠リレー振り返り♪【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-06T12:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=-UzCLrBPUuE"
   },
   {
    "id": "GnXMyyI9mRo",
