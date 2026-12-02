@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:06:11.698Z",
+ "updated": "2026-12-02T01:15:29.470Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,22 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "OwJCleIkgXc",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【完全初見】「ゼルダの伝説 時のオカリナ」最終回！？ #８【#華咲みもざ / ゆめかいろ】",
-   "start": "2026-11-24T12:00:33Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=OwJCleIkgXc"
-  },
-  {
-   "id": "3pq3Z6wqjOs",
-   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "【睡眠導入】やさしいお姉さんの読み聞かせ📖ムーミン谷の夏まつり【#花咲すみれ 】#vtuber",
-   "start": "2026-11-24T14:16:32Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=3pq3Z6wqjOs"
-  },
   {
    "id": "nbXDrAQhmpc",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -91,17 +75,17 @@
    "id": "MDz_Ks9YYu0",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【#学園アイドルマスター】花海咲季 STEP1親愛度コミュ鑑賞会♡＃１７【 #華咲みもざ / ネタバレ注意 】",
-   "start": "2026-12-01T12:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-01T11:59:36Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=MDz_Ks9YYu0"
   },
   {
-   "id": "_l3DD22yBto",
+   "id": "PcZbfPHCgU4",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "【睡眠導入】やさしいお姉さんの読み聞かせ📖ムーミン谷の夏まつり【#花咲すみれ 】#vtuber",
-   "start": "2026-12-01T14:00:00Z",
-   "status": "upcoming",
-   "url": "https://www.youtube.com/watch?v=_l3DD22yBto"
+   "title": "🔴【睡眠導入】やさしいお姉さんの読み聞かせ📖ムーミン谷の夏まつり【#花咲すみれ 】#vtuber",
+   "start": "2026-12-01T14:25:38Z",
+   "status": "none",
+   "url": "https://www.youtube.com/watch?v=PcZbfPHCgU4"
   },
   {
    "id": "M0Iij0R6muo",
@@ -142,6 +126,22 @@
    "start": "2026-12-05T07:00:00Z",
    "status": "upcoming",
    "url": "https://www.youtube.com/watch?v=f8CKCa5peK0"
+  },
+  {
+   "id": "PG58iGZ9pOs",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#バンドで恋する歌枠リレー】初めての主催！ノッていこうっ🎸✨️【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-05T10:30:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=PG58iGZ9pOs"
+  },
+  {
+   "id": "J40Wj5Cts4A",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#バンドで恋する歌枠リレー】閉会式🎹出演メンバーからのメッセージを紹介します！【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-05T11:30:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=J40Wj5Cts4A"
   },
   {
    "id": "-UzCLrBPUuE",
