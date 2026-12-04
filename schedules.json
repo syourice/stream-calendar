@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:31:57.770Z",
+ "updated": "2026-12-04T20:20:00.701Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,14 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "9trnjqQpuIg",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#りんごカップ】VALO大会練習スクリム🍎#まだ決まっていませんWIN【#華咲みもざ / VALORANT】",
-   "start": "2026-11-27T12:00:11Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=9trnjqQpuIg"
-  },
   {
    "id": "cSh9TBsbMd8",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -99,9 +91,17 @@
    "id": "bo7Mg77mXAc",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【#りんごカップ】はじめての大会出場！🍎#まだ決まっていませんWIN【#華咲みもざ / VALORANT】",
-   "start": "2026-12-04T12:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-04T11:51:09Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=bo7Mg77mXAc"
+  },
+  {
+   "id": "6xDd4iM2VZM",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "【#雑談 】チル雑談♪ダウンロードファイル勢 PCのお掃除する💻【#すみらいぶ 】#花咲すみれ",
+   "start": "2026-12-04T14:16:37Z",
+   "status": "none",
+   "url": "https://www.youtube.com/watch?v=6xDd4iM2VZM"
   },
   {
    "id": "f8CKCa5peK0",
