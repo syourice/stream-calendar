@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:05:25.763Z",
+ "updated": "2026-12-05T19:53:12.329Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,22 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "cSh9TBsbMd8",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【重大発表】デビュー5ヶ月＆登録者数1万人記念歌枠！【 #華咲みもざ / #karaoke 】",
-   "start": "2026-11-28T12:00:32Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=cSh9TBsbMd8"
-  },
-  {
-   "id": "xRvIcix1Qlw",
-   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "🔴【 #歌枠 】初見さん歓迎！同接50名様耐久💦 #すみらいぶ #耐久配信 #singingstream",
-   "start": "2026-11-28T14:01:29Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=xRvIcix1Qlw"
-  },
   {
    "id": "EF0P7nHU6E8",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
@@ -107,25 +91,33 @@
    "id": "f8CKCa5peK0",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【#バンドで恋する歌枠リレー】開会式🎸出演者さまの意気込みをご紹介✨【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-05T07:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-05T06:59:25Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=f8CKCa5peK0"
   },
   {
    "id": "PG58iGZ9pOs",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【#バンドで恋する歌枠リレー】初めての主催！ノッていこうっ🎸✨️【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-05T10:30:00Z",
-   "status": "upcoming",
+   "start": "2026-12-05T10:29:23Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=PG58iGZ9pOs"
   },
   {
    "id": "J40Wj5Cts4A",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【#バンドで恋する歌枠リレー】閉会式🎹出演メンバーからのメッセージを紹介します！【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-05T11:30:00Z",
-   "status": "upcoming",
+   "start": "2026-12-05T11:29:37Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=J40Wj5Cts4A"
+  },
+  {
+   "id": "Y4beslITAOA",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "【初見さん5人耐久】あなたの気分に歌をプレゼントします。【#歌枠 】#花咲すみれ #singingstream",
+   "start": "2026-12-05T14:15:32Z",
+   "status": "none",
+   "url": "https://www.youtube.com/watch?v=Y4beslITAOA"
   },
   {
    "id": "-UzCLrBPUuE",
