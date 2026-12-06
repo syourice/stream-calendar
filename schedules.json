@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:53:48.674Z",
+ "updated": "2026-12-06T15:15:58.232Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,14 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "EF0P7nHU6E8",
-   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "【娘と】ポケットにファンタジー / covered by ちょもち×花咲すみれ【歌ってみた】",
-   "start": "2026-11-29T12:00:07Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=EF0P7nHU6E8"
-  },
   {
    "id": "IHq9x8UM5Xs",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -123,16 +115,16 @@
    "id": "-UzCLrBPUuE",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【雑談】初のFPS大会＆主催歌枠リレー振り返り♪【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-06T12:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-06T12:00:02Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=-UzCLrBPUuE"
   },
   {
    "id": "GnXMyyI9mRo",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
    "title": "【#お姉さんパラダイス歌枠リレー 】おちゃめな全肯定おねえさんは好きですか？【#花咲すみれ 】#歌枠",
-   "start": "2026-12-06T12:10:00Z",
-   "status": "upcoming",
+   "start": "2026-12-06T12:07:33Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=GnXMyyI9mRo"
   }
  ]
