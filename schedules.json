@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:38:19.901Z",
+ "updated": "2026-12-08T01:17:47.240Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,14 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "IHq9x8UM5Xs",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【参加型】47都道府県リスナー集めチャレンジ！💐🎀【 #華咲みもざ / #雑談 】",
-   "start": "2026-11-30T12:00:11Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=IHq9x8UM5Xs"
-  },
   {
    "id": "MDz_Ks9YYu0",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -126,6 +118,22 @@
    "start": "2026-12-06T12:07:33Z",
    "status": "none",
    "url": "https://www.youtube.com/watch?v=GnXMyyI9mRo"
+  },
+  {
+   "id": "Z4vjr5U2mIk",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "【#歌枠 】裏話&お姉さん曲いっぱい歌うよ🌸【#花咲すみれ 】#お姉さんパラダイス歌枠リレー",
+   "start": "2026-12-07T14:06:37Z",
+   "status": "none",
+   "url": "https://www.youtube.com/watch?v=Z4vjr5U2mIk"
+  },
+  {
+   "id": "dmOGMxQDM0g",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【歌枠】ランチのお供に歌枠♪【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-09T03:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=dmOGMxQDM0g"
   }
  ]
 }
