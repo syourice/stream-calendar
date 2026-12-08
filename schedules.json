@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:17:47.240Z",
+ "updated": "2026-12-08T17:41:08.201Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,22 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "MDz_Ks9YYu0",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#学園アイドルマスター】花海咲季 STEP1親愛度コミュ鑑賞会♡＃１７【 #華咲みもざ / ネタバレ注意 】",
-   "start": "2026-12-01T11:59:36Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=MDz_Ks9YYu0"
-  },
-  {
-   "id": "PcZbfPHCgU4",
-   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "🔴【睡眠導入】やさしいお姉さんの読み聞かせ📖ムーミン谷の夏まつり【#花咲すみれ 】#vtuber",
-   "start": "2026-12-01T14:25:38Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=PcZbfPHCgU4"
-  },
   {
    "id": "M0Iij0R6muo",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -128,12 +112,28 @@
    "url": "https://www.youtube.com/watch?v=Z4vjr5U2mIk"
   },
   {
+   "id": "4WuqgSW6kGQ",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "🔴【睡眠導入】やさしいお姉さんの読み聞かせ📖ムーミン谷の夏まつり【#花咲すみれ 】#vtuber",
+   "start": "2026-12-08T14:04:19Z",
+   "status": "none",
+   "url": "https://www.youtube.com/watch?v=4WuqgSW6kGQ"
+  },
+  {
    "id": "dmOGMxQDM0g",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【歌枠】ランチのお供に歌枠♪【 #華咲みもざ / #karaoke 】",
+   "title": "【歌枠】ランチタイムを彩る歌枠♪【 #華咲みもざ / #karaoke 】",
    "start": "2026-12-09T03:00:00Z",
    "status": "upcoming",
    "url": "https://www.youtube.com/watch?v=dmOGMxQDM0g"
+  },
+  {
+   "id": "hV3pqY6Abw8",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【歌枠】お昼の歌枠♪１曲聴いてって♡【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-11T03:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=hV3pqY6Abw8"
   }
  ]
 }
