@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:15:03.889Z",
+ "updated": "2026-12-09T19:59:11.055Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,14 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "M0Iij0R6muo",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#りんごカップ】本番まであと2日!!VALO大会スクリム🍎#まだ決まっていませんWIN【#華咲みもざ / VALORANT】",
-   "start": "2026-12-02T12:00:49Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=M0Iij0R6muo"
-  },
   {
    "id": "qS0CpmOxZPs",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
@@ -124,7 +116,7 @@
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【歌枠】ボカロ縛りのランチタイム歌枠♪【 #華咲みもざ / #karaoke 】",
    "start": "2026-12-09T03:01:11Z",
-   "status": "live",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=dmOGMxQDM0g"
   },
   {
