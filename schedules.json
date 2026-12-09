@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:41:08.201Z",
+ "updated": "2026-12-09T03:15:03.889Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -122,10 +122,18 @@
   {
    "id": "dmOGMxQDM0g",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【歌枠】ランチタイムを彩る歌枠♪【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-09T03:00:00Z",
-   "status": "upcoming",
+   "title": "【歌枠】ボカロ縛りのランチタイム歌枠♪【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-09T03:01:11Z",
+   "status": "live",
    "url": "https://www.youtube.com/watch?v=dmOGMxQDM0g"
+  },
+  {
+   "id": "iNESAKXCmHw",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#学園アイドルマスター】篠澤広 STEP1親愛度コミュ鑑賞会♡＃１９【 #華咲みもざ / ネタバレ注意 】",
+   "start": "2026-12-10T13:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=iNESAKXCmHw"
   },
   {
    "id": "hV3pqY6Abw8",
@@ -134,6 +142,14 @@
    "start": "2026-12-11T03:00:00Z",
    "status": "upcoming",
    "url": "https://www.youtube.com/watch?v=hV3pqY6Abw8"
+  },
+  {
+   "id": "ng5URh9yTBk",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#学園アイドルマスター】有村麻央 STEP1親愛度コミュ鑑賞会♡＃２０【 #華咲みもざ / ネタバレ注意 】",
+   "start": "2026-12-13T13:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=ng5URh9yTBk"
   }
  ]
 }
