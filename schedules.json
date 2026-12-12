@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:08:49.060Z",
+ "updated": "2026-12-12T21:35:40.298Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,38 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "f8CKCa5peK0",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#バンドで恋する歌枠リレー】開会式🎸出演者さまの意気込みをご紹介✨【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-05T06:59:25Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=f8CKCa5peK0"
-  },
-  {
-   "id": "PG58iGZ9pOs",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#バンドで恋する歌枠リレー】初めての主催！ノッていこうっ🎸✨️【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-05T10:29:23Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=PG58iGZ9pOs"
-  },
-  {
-   "id": "J40Wj5Cts4A",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#バンドで恋する歌枠リレー】閉会式🎹出演メンバーからのメッセージを紹介します！【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-05T11:29:37Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=J40Wj5Cts4A"
-  },
-  {
-   "id": "Y4beslITAOA",
-   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "【初見さん5人耐久】あなたの気分に歌をプレゼントします。【#歌枠 】#花咲すみれ #singingstream",
-   "start": "2026-12-05T14:15:32Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=Y4beslITAOA"
-  },
   {
    "id": "-UzCLrBPUuE",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -112,6 +80,14 @@
    "url": "https://www.youtube.com/watch?v=hV3pqY6Abw8"
   },
   {
+   "id": "E9eFUmKNDnI",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "【#歌枠 】リアルライブチケット手売り3枚売るまで終われません配信🎤✨【#vtuber 】#花咲すみれ",
+   "start": "2026-12-12T14:02:19Z",
+   "status": "none",
+   "url": "https://www.youtube.com/watch?v=E9eFUmKNDnI"
+  },
+  {
    "id": "ng5URh9yTBk",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【#学園アイドルマスター】雨夜燕 STEP1親愛度コミュ鑑賞会♡＃２０【 #華咲みもざ / ネタバレ注意 】",
@@ -126,6 +102,14 @@
    "start": "2026-12-14T12:00:00Z",
    "status": "upcoming",
    "url": "https://www.youtube.com/watch?v=rUU7_uQzomg"
+  },
+  {
+   "id": "FoxDjeA9NPE",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "【 歌枠/睡眠導入】優しいお姉さんの雑談と癒しの静かなお歌枠🌙【 花咲すみれ】#すみらいぶ",
+   "start": "2026-12-14T14:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=FoxDjeA9NPE"
   },
   {
    "id": "DFjtLW-jEbA",
