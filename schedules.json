@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:54:59.558Z",
+ "updated": "2026-12-12T05:08:49.060Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,22 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "bo7Mg77mXAc",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#りんごカップ】はじめての大会出場！🍎#まだ決まっていませんWIN【#華咲みもざ / VALORANT】",
-   "start": "2026-12-04T11:51:09Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=bo7Mg77mXAc"
-  },
-  {
-   "id": "6xDd4iM2VZM",
-   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "【#雑談 】チル雑談♪ダウンロードファイル勢 PCのお掃除する💻【#すみらいぶ 】#花咲すみれ",
-   "start": "2026-12-04T14:16:37Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=6xDd4iM2VZM"
-  },
   {
    "id": "f8CKCa5peK0",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -134,6 +118,22 @@
    "start": "2026-12-13T13:00:00Z",
    "status": "upcoming",
    "url": "https://www.youtube.com/watch?v=ng5URh9yTBk"
+  },
+  {
+   "id": "rUU7_uQzomg",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【Minecraft】こまみも♡はじめての建築に挑戦したい！【#華咲みもざ / ゆめかいろ鯖】",
+   "start": "2026-12-14T12:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=rUU7_uQzomg"
+  },
+  {
+   "id": "DFjtLW-jEbA",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "【#amongus 】今年もお世話になった仲良しと飲酒あもあす忘年会2026🍻【#花咲すみれ 】#vtuber",
+   "start": "2026-12-15T12:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=DFjtLW-jEbA"
   },
   {
    "id": "oYNlW06I8DA",
