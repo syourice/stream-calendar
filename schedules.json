@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:17:32.443Z",
+ "updated": "2026-12-15T00:35:32.227Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,14 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "Z4vjr5U2mIk",
-   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "【#歌枠 】裏話&お姉さん曲いっぱい歌うよ🌸【#花咲すみれ 】#お姉さんパラダイス歌枠リレー",
-   "start": "2026-12-07T14:06:37Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=Z4vjr5U2mIk"
-  },
   {
    "id": "4WuqgSW6kGQ",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
@@ -83,16 +75,16 @@
    "id": "rUU7_uQzomg",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【Minecraft】こまみも♡はじめての建築に挑戦したい！【#華咲みもざ / ゆめかいろ鯖】",
-   "start": "2026-12-14T12:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-14T11:59:42Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=rUU7_uQzomg"
   },
   {
    "id": "FoxDjeA9NPE",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
    "title": "【 歌枠/睡眠導入】優しいお姉さんの雑談と癒しの静かなお歌枠🌙【 花咲すみれ】#すみらいぶ",
-   "start": "2026-12-14T14:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-14T14:09:23Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=FoxDjeA9NPE"
   },
   {
@@ -110,6 +102,22 @@
    "start": "2026-12-16T13:00:00Z",
    "status": "upcoming",
    "url": "https://www.youtube.com/watch?v=oYNlW06I8DA"
+  },
+  {
+   "id": "WuBMxENcf9E",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【歌枠】3Dライブお疲れ様♡振り返りつつ歌うよ♪【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-20T13:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=WuBMxENcf9E"
+  },
+  {
+   "id": "McdRwkOe6KM",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#学園アイドルマスター】有村麻央 STEP1親愛度コミュ鑑賞会♡＃２２【 #華咲みもざ / ネタバレ注意 】",
+   "start": "2026-12-21T13:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=McdRwkOe6KM"
   }
  ]
 }
