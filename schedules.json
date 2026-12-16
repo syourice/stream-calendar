@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:55:11.031Z",
+ "updated": "2026-12-16T16:42:42.150Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,14 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "dmOGMxQDM0g",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【歌枠】ボカロ縛りのランチタイム歌枠♪【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-09T03:01:11Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=dmOGMxQDM0g"
-  },
   {
    "id": "iNESAKXCmHw",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -91,8 +83,8 @@
    "id": "oYNlW06I8DA",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【#学園アイドルマスター】藤田ことね STEP1親愛度コミュ鑑賞会♡＃２１【 #華咲みもざ / ネタバレ注意 】",
-   "start": "2026-12-16T13:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-16T13:00:21Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=oYNlW06I8DA"
   },
   {
@@ -110,6 +102,22 @@
    "start": "2026-12-21T13:00:00Z",
    "status": "upcoming",
    "url": "https://www.youtube.com/watch?v=McdRwkOe6KM"
+  },
+  {
+   "id": "K2Ch9jBZ6Ig",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#学園アイドルマスター】姫﨑莉波 STEP1親愛度コミュ鑑賞会♡＃２３【 #華咲みもざ / ネタバレ注意 】",
+   "start": "2026-12-22T13:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=K2Ch9jBZ6Ig"
+  },
+  {
+   "id": "ZfnXLwsZCfs",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【Euro Truck Simulator 2】あけおめ爆走コラボ🌟初めてのトラック運転！【#華咲みもざ / #ゆめみなな】",
+   "start": "2027-01-06T13:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=ZfnXLwsZCfs"
   }
  ]
 }
