@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:39:50.572Z",
+ "updated": "2026-12-20T16:51:10.909Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,14 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ng5URh9yTBk",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#学園アイドルマスター】雨夜燕 STEP1親愛度コミュ鑑賞会♡＃２０【 #華咲みもざ / ネタバレ注意 】",
-   "start": "2026-12-13T13:02:25Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=ng5URh9yTBk"
-  },
   {
    "id": "rUU7_uQzomg",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -58,17 +50,17 @@
   {
    "id": "pUZieABan8g",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "12/20 21:00 ～ premier",
-   "start": "2026-12-20T12:00:00Z",
-   "status": "upcoming",
+   "title": "【歌ってみた】Fun Fun Christmas / 花咲すみれ(cover) #オリジナルmv",
+   "start": "2026-12-20T12:00:09Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=pUZieABan8g"
   },
   {
    "id": "WuBMxENcf9E",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【歌枠】3Dライブお疲れ様♡振り返りつつ歌うよ♪【 #華咲みもざ / #karaoke 】",
-   "start": "2026-12-20T13:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-20T13:20:44Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=WuBMxENcf9E"
   },
   {
