@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:43:05.147Z",
+ "updated": "2026-12-20T11:39:50.572Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -54,6 +54,14 @@
    "start": "2026-12-16T13:00:21Z",
    "status": "none",
    "url": "https://www.youtube.com/watch?v=oYNlW06I8DA"
+  },
+  {
+   "id": "pUZieABan8g",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "12/20 21:00 ～ premier",
+   "start": "2026-12-20T12:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=pUZieABan8g"
   },
   {
    "id": "WuBMxENcf9E",
