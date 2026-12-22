@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:16:27.968Z",
+ "updated": "2026-12-22T00:04:00.701Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -52,15 +52,15 @@
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【#学園アイドルマスター】有村麻央 STEP1親愛度コミュ鑑賞会♡＃２２【 #華咲みもざ / ネタバレ注意 】",
    "start": "2026-12-21T13:00:31Z",
-   "status": "live",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=McdRwkOe6KM"
   },
   {
    "id": "wshp3Du3_Nw",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "【 歌枠/睡眠導入】リアルライブ振り返り＆癒しの静かなお歌枠🌙【 花咲すみれ】#すみらいぶ",
+   "title": "⚠️6:25～6:40までは爆異音が鳴るので注意⚠️リアルライブ振り返り＆癒しの静かなお歌枠🌙【 花咲すみれ】#すみらいぶ",
    "start": "2026-12-21T14:04:38Z",
-   "status": "live",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=wshp3Du3_Nw"
   },
   {
@@ -70,6 +70,14 @@
    "start": "2026-12-22T13:00:00Z",
    "status": "upcoming",
    "url": "https://www.youtube.com/watch?v=K2Ch9jBZ6Ig"
+  },
+  {
+   "id": "9j0ytheO2zM",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#りんごカップ】はじめての大会出場！🍎#まだ決まっていませんWIN【#華咲みもざ / VALORANT】",
+   "start": "2026-12-23T12:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=9j0ytheO2zM"
   },
   {
    "id": "npRyG_uXQC8",
