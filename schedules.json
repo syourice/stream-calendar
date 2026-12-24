@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:16:07.007Z",
+ "updated": "2026-12-24T22:30:03.384Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -68,16 +68,24 @@
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【🎅メリークリスマス🎄】一緒にお菓子パーティーしよっ♪【 #華咲みもざ / #merrychristmas 】",
    "start": "2026-12-24T13:00:09Z",
-   "status": "live",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=npRyG_uXQC8"
   },
   {
    "id": "vbtW4nwDSg4",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
    "title": "【#歌枠 】あったかい気持ちになれるクリスマスソング縛り歌枠🎄【#花咲すみれ  】#vtuber",
-   "start": "2026-12-24T14:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-24T14:17:33Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=vbtW4nwDSg4"
+  },
+  {
+   "id": "eK0jv2eQTGY",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【歌枠】STEP1読了記念！学マス曲縛り歌枠✨【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-25T13:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=eK0jv2eQTGY"
   },
   {
    "id": "INQ8n2G97ZU",
