@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:04:45.160Z",
+ "updated": "2026-12-25T22:29:27.386Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -82,18 +82,34 @@
   {
    "id": "eK0jv2eQTGY",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【歌枠】STEP1読了記念！学マス曲縛り歌枠✨【 #華咲みもざ / #karaoke 】",
+   "title": "【#学園アイドルマスター / 歌枠】STEP1読了記念！学マス曲縛り歌枠✨【 #華咲みもざ / #karaoke 】",
    "start": "2026-12-25T12:59:55Z",
-   "status": "live",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=eK0jv2eQTGY"
   },
   {
    "id": "INQ8n2G97ZU",
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
    "title": "【#雑談 】告知アリ💜みんなでクリスマスパーティーしよ！【#花咲すみれ 】#vtuber",
-   "start": "2026-12-25T14:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-25T14:05:15Z",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=INQ8n2G97ZU"
+  },
+  {
+   "id": "CXANSAnblW0",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【#アニボカ紅白V歌枠リレー】アニソン担当！アイドル全開でいくよ♡【 #華咲みもざ / #karaoke 】",
+   "start": "2026-12-26T07:30:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=CXANSAnblW0"
+  },
+  {
+   "id": "UNN3In1YUeQ",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【デビュー半年記念】みんなでお祝い＆新イラスト公開♡【 #華咲みもざ / 記念配信 】",
+   "start": "2026-12-28T13:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=UNN3In1YUeQ"
   },
   {
    "id": "ZfnXLwsZCfs",
