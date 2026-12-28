@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:51:50.739Z",
+ "updated": "2026-12-28T15:37:24.979Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -15,22 +15,6 @@
   }
  ],
  "events": [
-  {
-   "id": "McdRwkOe6KM",
-   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
-   "title": "【#学園アイドルマスター】有村麻央 STEP1親愛度コミュ鑑賞会♡＃２２【 #華咲みもざ / ネタバレ注意 】",
-   "start": "2026-12-21T13:00:31Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=McdRwkOe6KM"
-  },
-  {
-   "id": "wshp3Du3_Nw",
-   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
-   "title": "⚠️6:25～6:40までは爆異音が鳴るので注意⚠️リアルライブ振り返り＆癒しの静かなお歌枠🌙【 花咲すみれ】#すみらいぶ",
-   "start": "2026-12-21T14:04:38Z",
-   "status": "none",
-   "url": "https://www.youtube.com/watch?v=wshp3Du3_Nw"
-  },
   {
    "id": "K2Ch9jBZ6Ig",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -99,9 +83,17 @@
    "id": "UNN3In1YUeQ",
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【デビュー半年記念】みんなでお祝い＆新イラスト公開♡【 #華咲みもざ / 記念配信 】",
-   "start": "2026-12-28T13:00:00Z",
-   "status": "upcoming",
+   "start": "2026-12-28T13:01:24Z",
+   "status": "live",
    "url": "https://www.youtube.com/watch?v=UNN3In1YUeQ"
+  },
+  {
+   "id": "B1-RyGWGyrQ",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "【 歌枠/睡眠導入】優しいお姉さんの雑談と癒しの静かなお歌枠🌙【 花咲すみれ】#すみらいぶ",
+   "start": "2026-12-28T14:01:03Z",
+   "status": "live",
+   "url": "https://www.youtube.com/watch?v=B1-RyGWGyrQ"
   },
   {
    "id": "ZfnXLwsZCfs",
