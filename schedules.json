@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:35:02.149Z",
+ "updated": "2026-12-29T23:06:16.508Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -92,8 +92,16 @@
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【手料理写真あり】こまみもオフコラボ♡半年記念パーティー🎂【 #華咲みもざ / 記念配信 】",
    "start": "2026-12-29T12:00:50Z",
-   "status": "live",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=35SEBm50dX0"
+  },
+  {
+   "id": "FoXbG3bSXSQ",
+   "ch": "UCSBEnELOnKNtkjENIko0Q8A",
+   "title": "【#歌枠 】1年の振り返りお歌枠♪良いお年を言ってって🎍【#花咲すみれ 】#singingstream",
+   "start": "2026-12-30T14:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=FoXbG3bSXSQ"
   },
   {
    "id": "dugmefWl8jA",
