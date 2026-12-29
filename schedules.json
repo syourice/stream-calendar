@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:37:24.979Z",
+ "updated": "2026-12-29T01:29:52.775Z",
  "channels": [
   {
    "id": "UCn8KqO0eujog_GsnkoilQgQ",
@@ -84,7 +84,7 @@
    "ch": "UCn8KqO0eujog_GsnkoilQgQ",
    "title": "【デビュー半年記念】みんなでお祝い＆新イラスト公開♡【 #華咲みもざ / 記念配信 】",
    "start": "2026-12-28T13:01:24Z",
-   "status": "live",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=UNN3In1YUeQ"
   },
   {
@@ -92,8 +92,16 @@
    "ch": "UCSBEnELOnKNtkjENIko0Q8A",
    "title": "【 歌枠/睡眠導入】優しいお姉さんの雑談と癒しの静かなお歌枠🌙【 花咲すみれ】#すみらいぶ",
    "start": "2026-12-28T14:01:03Z",
-   "status": "live",
+   "status": "none",
    "url": "https://www.youtube.com/watch?v=B1-RyGWGyrQ"
+  },
+  {
+   "id": "dugmefWl8jA",
+   "ch": "UCn8KqO0eujog_GsnkoilQgQ",
+   "title": "【あけましておめでとう】2027年最初の歌枠配信✨【 #華咲みもざ / #karaoke 】",
+   "start": "2027-01-03T13:00:00Z",
+   "status": "upcoming",
+   "url": "https://www.youtube.com/watch?v=dugmefWl8jA"
   },
   {
    "id": "ZfnXLwsZCfs",
